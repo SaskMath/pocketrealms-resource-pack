@@ -6,6 +6,8 @@ It contains only the resource pack. There is no server code here.
 
 ## Download
 
+- Pack (version 1.3.0, gear skins, item icons and shop pictures): https://raw.githubusercontent.com/SaskMath/pocketrealms-resource-pack/main/pocketrealms-skins-java-1.3.0.zip
+- SHA-1: `c56d0948ba89a46c7bfa32789ab9270943da1030`
 - Pack (version 1.2.0, gear skins, item icons and shop pictures): https://raw.githubusercontent.com/SaskMath/pocketrealms-resource-pack/main/pocketrealms-skins-java-1.2.0.zip
 - SHA-1: `d29b08456785476e845acacb3123a59ec4f44b1b`
 - Pack (version 1.1.0, gear skins and item icons): https://raw.githubusercontent.com/SaskMath/pocketrealms-resource-pack/main/pocketrealms-skins-java-1.1.0.zip
